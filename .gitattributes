@@ -1,0 +1,2 @@
+# Shell-Skripte brauchen auch unter Windows LF-Zeilenenden
+*.sh text eol=lf

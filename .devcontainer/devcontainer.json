@@ -1,0 +1,13 @@
+{
+  "name": "note-cli",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "sudo ln -sf \"$PWD/note.sh\" /usr/local/bin/note",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vsliveshare.vsliveshare"]
+    }
+  }
+}
