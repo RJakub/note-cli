@@ -18,6 +18,16 @@ if [ "$COMMAND" == "add" ]; then
     echo "$CONTENT" > "$DB_DIR/$HASH"
     echo "Notiz gespeichert unter Hash: $HASH"
 
+elif [ "$COMMAND" == "delete" ]; then
+    # Für Branch: feature/delete (Commit: "Implement note delete")
+    HASH=$2
+    if [ -z "$HASH" ]; then
+        echo "Bitte Hash angeben. Beispiel: ./note.sh delete <hash>"
+        exit 1
+    fi
+    rm -f "$DB_DIR/$HASH"
+    echo "Notiz $HASH gelöscht."
+
 else
-    echo "Verwendung: ./note.sh {add} [Text]"
+    echo "Verwendung: ./note.sh {add|delete} [Text oder Hash]"
 fi
