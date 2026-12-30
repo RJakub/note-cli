@@ -30,4 +30,3 @@ elif [ "$COMMAND" == "delete" ]; then
 
 else
     echo "Verwendung: ./note.sh {add|delete} [Text oder Hash]"
-fi
