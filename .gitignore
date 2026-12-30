@@ -1,0 +1,8 @@
+# Persönliche Notizen nicht versionieren, nur den leeren Ordner
+.notes/db/*
+!.notes/db/.gitkeep
+
+# Betriebssystem und Editor
+.DS_Store
+Thumbs.db
+*.swp
